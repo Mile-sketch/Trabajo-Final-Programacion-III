@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contacto — Meeple Corner</title>
+<meta name="description" content="Escribinos, visitanos o llamanos. Dirección, teléfono, horario y formulario de contacto de Meeple Corner.">
+<link rel="icon" href="IMG/favicon.png" type="image/png">
+<link rel="stylesheet" href="CSS/main.css">
+</head>
+<body>
+
+<header class="encabezado">
+  <div class="contenedor">
+    <a href="index.html" class="marca">
+      <img src="IMG/logoMeeple.png" alt="Meeple Corner" class="clara">
+      <img src="IMG/logoMeeple-blanco.png" alt="Meeple Corner" class="oscura">
+    </a>
+    <button class="hamburguesa" id="botonMenu" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-principal" id="navPrincipal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a href="noticias.html">Noticias</a></li>
+        <li><a href="pregunta.html">Preguntas</a></li>
+        <li><a href="Formulario.html" aria-current="page">Contacto</a></li>
+      </ul>
+    </nav>
+    <div class="acciones-header">
+      <button class="interruptor-tema" aria-label="Cambiar entre modo claro y oscuro" aria-pressed="false"><span class="bolita"></span></button>
+    </div>
+  </div>
+</header>
+
+<section class="encabezado-pagina">
+  <div class="contenedor">
+    <p class="migas"><a href="index.html">Inicio</a> / Contacto</p>
+    <h1>Hablemos de tu próxima partida</h1>
+  </div>
+</section>
+
+<section>
+  <div class="contenedor grid grid-2 espacio-50 alinear-inicio">
+
+    <div class="reveal">
+      <span class="eyebrow">Contacto</span>
+      <h2>Visitanos o escribinos</h2>
+      <div class="info-contacto">
+        <div class="info-item">
+          <div class="icono">📍</div>
+          <div><strong>Dirección</strong><p>Av. Costanera esq. Mcal. Estigarribia, Encarnación, Paraguay</p></div>
+        </div>
+        <div class="info-item">
+          <div class="icono">📞</div>
+          <div><strong>Teléfono</strong><p>+595 987 654 321</p></div>
+        </div>
+        <div class="info-item">
+          <div class="icono">✉️</div>
+          <div><strong>Correo</strong><p>hola@meeplecorner.com.py</p></div>
+        </div>
+        <div class="info-item">
+          <div class="icono">🕒</div>
+          <div><strong>Horario</strong><p>Lun a Sáb: 9:00–20:00 hs</p></div>
+        </div>
+      </div>
+
+      <div class="mapa">
+        <iframe src="https://www.google.com/maps?q=Encarnaci%C3%B3n%2C%20Paraguay&output=embed" title="Ubicación de Meeple Corner en Encarnación" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+
+    <div class="tarjeta tarjeta-formulario reveal reveal-retraso-1">
+      <h2>Envianos un mensaje</h2>
+      <p class="subtitulo-formulario">Respondemos dentro de las próximas 24 horas hábiles.</p>
+
+      <form id="formulario-contacto" novalidate>
+        <div class="form-grid">
+          <div class="campo">
+            <label for="nombre">Nombre *</label>
+            <input type="text" id="nombre" name="nombre" required>
+            <span class="error"></span>
+          </div>
+          <div class="campo">
+            <label for="apellido">Apellido *</label>
+            <input type="text" id="apellido" name="apellido" required>
+            <span class="error"></span>
+          </div>
+          <div class="campo">
+            <label for="correo">Correo electrónico *</label>
+            <input type="email" id="correo" name="correo" required>
+            <span class="error"></span>
+          </div>
+          <div class="campo">
+            <label for="telefono">Teléfono *</label>
+            <input type="tel" id="telefono" name="telefono" placeholder="+595 981 123 456" required>
+            <span class="error"></span>
+          </div>
+          <div class="campo">
+            <label for="asunto">Asunto *</label>
+            <input type="text" id="asunto" name="asunto" required>
+            <span class="error"></span>
+          </div>
+          <div class="campo">
+            <label for="tipoConsulta">Tipo de consulta *</label>
+            <select id="tipoConsulta" name="tipo" required>
+              <option value="">Seleccione una opción</option>
+              <option value="Consulta general">Consulta general</option>
+              <option value="Disponibilidad de producto">Disponibilidad de producto</option>
+              <option value="Eventos y torneos">Eventos y torneos</option>
+              <option value="Consignación de juegos">Consignación de juegos</option>
+              <option value="Queja o reclamo">Queja o reclamo</option>
+            </select>
+            <span class="error"></span>
+          </div>
+          <div class="campo ancho">
+            <label for="mensaje">Mensaje *</label>
+            <textarea id="mensaje" name="mensaje" required placeholder="Contanos en qué te podemos ayudar..."></textarea>
+            <span class="error"></span>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primario mt-8">Enviar mensaje</button>
+        <div id="mensaje-envio" class="mensaje-envio" role="status"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="pie">
+  <div class="contenedor">
+    <div>
+      <h4 class="pie-espaciador" aria-hidden="true">Meeple Corner</h4>
+      <div class="pie-marca"><img src="IMG/logoMeeple-blanco.png" alt="Meeple Corner"></div>
+      <p>Tienda de juegos clásicos: estrategia, familia y cartas para todas las edades.</p>
+      <div class="redes">
+        <a href="https://www.instagram.com/meeplecorner" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+        <a href="https://x.com/meeplecorner" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a>
+        <a href="https://www.facebook.com/meeplecorner" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h4>Ayuda</h4>
+      <ul>
+        <li><a href="noticias.html">Noticias</a></li>
+        <li><a href="pregunta.html">Preguntas frecuentes</a></li>
+        <li><a href="Formulario.html">Contacto</a></li>
+        <li><a href="desarrolladores.html">Desarrolladores</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contacto</h4>
+      <ul>
+        <li>Av. Costanera esq. Mcal. Estigarribia, Encarnación</li>
+        <li>+595 987 654 321</li>
+        <li>hola@meeplecorner.com.py</li>
+        <li>Lun a Sáb 9:00–20:00</li>
+      </ul>
+    </div>
+  </div>
+  <div class="pie-inferior">
+    <span>© <span id="anio-actual"></span> Meeple Corner. Todos los derechos reservados.</span>
+    <a href="privacidad.html">Política de privacidad</a>
+  </div>
+</footer>
+
+<button class="volver-arriba" aria-label="Volver arriba">↑</button>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="JS/main.js"></script>
+</body>
+</html>

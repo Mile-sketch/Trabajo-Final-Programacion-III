@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Productos — Meeple Corner</title>
+<meta name="description" content="Catálogo de juegos clásicos de Meeple Corner: ajedrez, damas, mancala, mahjong, go, backgammon y más.">
+<link rel="icon" href="IMG/favicon.png" type="image/png">
+<link rel="stylesheet" href="CSS/main.css">
+</head>
+<body>
+
+<header class="encabezado">
+  <div class="contenedor">
+    <a href="index.html" class="marca">
+      <img src="IMG/logoMeeple.png" alt="Meeple Corner" class="clara">
+      <img src="IMG/logoMeeple-blanco.png" alt="Meeple Corner" class="oscura">
+    </a>
+    <button class="hamburguesa" id="botonMenu" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-principal" id="navPrincipal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="productos.html" aria-current="page">Productos</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a href="noticias.html">Noticias</a></li>
+        <li><a href="pregunta.html">Preguntas</a></li>
+        <li><a href="Formulario.html">Contacto</a></li>
+      </ul>
+    </nav>
+    <div class="acciones-header">
+      <button class="interruptor-tema" aria-label="Cambiar entre modo claro y oscuro" aria-pressed="false"><span class="bolita"></span></button>
+    </div>
+  </div>
+</header>
+
+<section class="encabezado-pagina">
+  <div class="contenedor">
+    <p class="migas"><a href="index.html">Inicio</a> / Productos</p>
+    <h1>Nuestro catálogo</h1>
+  </div>
+</section>
+
+<section>
+  <div class="contenedor">
+    <div class="encabezado-seccion reveal">
+      <span class="eyebrow">Catálogo completo</span>
+      <h2>Doce clásicos, tres categorías</h2>
+      <p>Filtra por categoría y toca "Ver más" para conocer jugadores, edad recomendada y duración de cada título.</p>
+    </div>
+    <div class="filtro-categorias filtro-productos reveal">
+      <button class="activo" data-categoria="todas">Todos</button>
+      <button data-categoria="Estrategia">Estrategia</button>
+      <button data-categoria="Familiar">Familiar</button>
+      <button data-categoria="Cartas">Cartas</button>
+    </div>
+    <div class="grid grid-4">
+      <article class="tarjeta reveal" data-producto-categoria="Estrategia">
+        <div class="tarjeta-media"><img src="IMG/productos/ajedrez.jpg" alt="Ajedrez, juego de mesa de estrategia"></div>
+        <div class="tarjeta-cuerpo">
+          <span class="chip">Estrategia</span>
+          <h3>Ajedrez</h3>
+          <p>El clásico duelo de estrategia pura, sin azar.</p>
+          <div class="tarjeta-pie">
+            <span class="precio">$35.00</span>
+            <button class="btn btn-chico btn-outline" data-abre-modal="modal-ajedrez">Ver más</button>
+          </div>
+        </div>
+      </article>
+      <article class="tarjeta reveal" data-producto-categoria="Familiar">
+        <div class="tarjeta-media"><img src="IMG/productos/serpientes-y-escaleras.jpg" alt="Serpientes y Escaleras, juego de mesa de familiar"></div>
+        <div class="tarjeta-cuerpo">
+          <span class="chip">Familiar</span>
+          <h3>Serpientes y Escaleras</h3>
+          <p>Sube por las escaleras, esquivá las serpientes.</p>
+          <div class="tarjeta-pie">
+            <span class="precio">$15.00</span>
+            <button class="btn btn-chico btn-outline" data-abre-modal="modal-serpientes-y-escaleras">Ver más</button>
+          </div>
+        </div>
+      </article>
+      <article class="tarjeta reveal" data-producto-categoria="Estrategia">
+        <div class="tarjeta-media"><img src="IMG/productos/damas.jpg" alt="Damas, juego de mesa de estrategia"></div>
+        <div class="tarjeta-cuerpo">
+          <span class="chip">Estrategia</span>
+          <h3>Damas</h3>
+          <p>Capturá todas las fichas rivales saltando en diagonal.</p>
+          <div class="tarjeta-pie">
+            <span class="precio">$18.00</span>
+            <button class="btn btn-chico btn-outline" data-abre-modal="modal-damas">Ver más</button>
+          </div>
+        </div>
+      </article>
+      <article class="tarjeta reveal" data-producto-categoria="Estrategia">
+        <div class="tarjeta-media"><img src="IMG/productos/shogi.jpg" alt="Shogi, juego de mesa de estrategia"></div>
+        <div class="tarjeta-cuerpo">
+          <span class="chip">Estrategia</span>
+          <h3>Shogi</h3>
+          <p>El ajedrez japonés: capturá piezas y reincorporalas a tu ejército.</p>
+          <div class="tarjeta-pie">
+            <span class="precio">$28.00</span>
+            <button class="btn btn-chico btn-outline" data-abre-modal="modal-shogi">Ver más</button>
+          </div>
+        </div>
+      </article>
+      <article class="tarjeta reveal" data-producto-categoria="Familiar">
+        <div class="tarjeta-media"><img src="IMG/productos/mancala.jpg" alt="Mancala, juego de mesa de familiar"></div>
+        <div class="tarjeta-cuerpo">
+          <span class="chip">Familiar</span>
+          <h3>Mancala</h3>
+          <p>Sembrá y cosechá semillas en el juego más antiguo del mundo.</p>
+          <div class="tarjeta-pie">
+            <span class="precio">$20.00</span>
+            <button class="btn btn-chico btn-outline" data-abre-modal="modal-mancala">Ver más</button>
+          </div>
+        </div>
+      </article>
+      <article class="tarjeta reveal" data-producto-categoria="Cartas">
+        <div class="tarjeta-media"><img src="IMG/productos/cartas-de-poker.jpg" alt="Cartas de Póker, juego de mesa de cartas"></div>
+        <div class="tarjeta-cuerpo">
+          <span class="chip">Cartas</span>
+          <h3>Cartas de Póker</h3>
+          <p>El mazo clásico para póker y decenas de juegos más.</p>
+          <div class="tarjeta-pie">
+            <span class="precio">$10.00</span>
+            <button class="btn btn-chico btn-outline" data-abre-modal="modal-cartas-de-poker">Ver más</button>
+          </div>
+        </div>
+      </article>
+      <article class="tarjeta reveal" data-producto-categoria="Familiar">
+        <div class="tarjeta-media"><img src="IMG/productos/parchis.jpg" alt="Parchís, juego de mesa de familiar"></div>
+        <div class="tarjeta-cuerpo">
+          <span class="chip">Familiar</span>
+          <h3>Parchís</h3>
+          <p>La carrera de fichas por el tablero en cruz.</p>
+          <div class="tarjeta-pie">
+            <span class="precio">$22.00</span>
+            <button class="btn btn-chico btn-outline" data-abre-modal="modal-parchis">Ver más</button>
+          </div>
+        </div>
+      </article>
+      <article class="tarjeta reveal" data-producto-categoria="Estrategia">
+        <div class="tarjeta-media"><img src="IMG/productos/mahjong.jpg" alt="Mahjong, juego de mesa de estrategia"></div>
+        <div class="tarjeta-cuerpo">
+          <span class="chip">Estrategia</span>
+          <h3>Mahjong</h3>
+          <p>Fichas ilustradas y estrategia milenaria china.</p>
+          <div class="tarjeta-pie">
+            <span class="precio">$55.00</span>
+            <button class="btn btn-chico btn-outline" data-abre-modal="modal-mahjong">Ver más</button>
+          </div>
+        </div>
+      </article>
+      <article class="tarjeta reveal" data-producto-categoria="Estrategia">
+        <div class="tarjeta-media"><img src="IMG/productos/go.jpg" alt="Go, juego de mesa de estrategia"></div>
+        <div class="tarjeta-cuerpo">
+          <span class="chip">Estrategia</span>
+          <h3>Go</h3>
+          <p>Rodeá territorio con piedras blancas y negras.</p>
+          <div class="tarjeta-pie">
+            <span class="precio">$40.00</span>
+            <button class="btn btn-chico btn-outline" data-abre-modal="modal-go">Ver más</button>
+          </div>
+        </div>
+      </article>
+      <article class="tarjeta reveal" data-producto-categoria="Estrategia">
+        <div class="tarjeta-media"><img src="IMG/productos/backgammon.jpg" alt="Backgammon, juego de mesa de estrategia"></div>
+        <div class="tarjeta-cuerpo">
+          <span class="chip">Estrategia</span>
+          <h3>Backgammon</h3>
+          <p>Fichas, dados y estrategia en el tablero de triángulos.</p>
+          <div class="tarjeta-pie">
+            <span class="precio">$45.00</span>
+            <button class="btn btn-chico btn-outline" data-abre-modal="modal-backgammon">Ver más</button>
+          </div>
+        </div>
+      </article>
+      <article class="tarjeta reveal" data-producto-categoria="Familiar">
+        <div class="tarjeta-media"><img src="IMG/productos/domino.jpg" alt="Dominó, juego de mesa de familiar"></div>
+        <div class="tarjeta-cuerpo">
+          <span class="chip">Familiar</span>
+          <h3>Dominó</h3>
+          <p>Encadená fichas dobles y sumá los puntos justos.</p>
+          <div class="tarjeta-pie">
+            <span class="precio">$16.00</span>
+            <button class="btn btn-chico btn-outline" data-abre-modal="modal-domino">Ver más</button>
+          </div>
+        </div>
+      </article>
+      <article class="tarjeta reveal" data-producto-categoria="Cartas">
+        <div class="tarjeta-media"><img src="IMG/productos/baraja-espanola.jpg" alt="Baraja Española, juego de mesa de cartas"></div>
+        <div class="tarjeta-cuerpo">
+          <span class="chip">Cartas</span>
+          <h3>Baraja Española</h3>
+          <p>Oros, copas, espadas y bastos para el truco y más.</p>
+          <div class="tarjeta-pie">
+            <span class="precio">$9.00</span>
+            <button class="btn btn-chico btn-outline" data-abre-modal="modal-baraja-espanola">Ver más</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="superposicion" id="modal-ajedrez">
+  <div class="modal">
+    <button class="modal-cerrar" aria-label="Cerrar">✕</button>
+    <div class="modal-media"><img src="IMG/productos/ajedrez.jpg" alt="Ajedrez"></div>
+    <div class="modal-cuerpo">
+      <span class="chip">Estrategia</span>
+      <h2>Ajedrez</h2>
+      <p>Dos ejércitos de 16 piezas se enfrentan sobre 64 casillas en el juego de estrategia más estudiado de la historia. Ideal para quienes buscan planificación a largo plazo, táctica y un desafío mental que nunca se repite igual.</p>
+      <p><strong>Jugadores:</strong> 2 jugadores &nbsp;·&nbsp; <strong>Edad recomendada:</strong> 6+ &nbsp;·&nbsp; <strong>Duración:</strong> 20–60 min</p>
+      <p class="precio">$35.00</p>
+      <a href="Formulario.html" class="btn btn-primario">Consultar disponibilidad</a>
+    </div>
+  </div>
+</div>
+<div class="superposicion" id="modal-serpientes-y-escaleras">
+  <div class="modal">
+    <button class="modal-cerrar" aria-label="Cerrar">✕</button>
+    <div class="modal-media"><img src="IMG/productos/serpientes-y-escaleras.jpg" alt="Serpientes y Escaleras"></div>
+    <div class="modal-cuerpo">
+      <span class="chip">Familiar</span>
+      <h2>Serpientes y Escaleras</h2>
+      <p>Tirá el dado y avanzá casillero por casillero: las escaleras te dan un empujón hacia la meta y las serpientes te mandan de nuevo para atrás. Puro azar y emoción para jugar en familia con los más chicos.</p>
+      <p><strong>Jugadores:</strong> 2–4 jugadores &nbsp;·&nbsp; <strong>Edad recomendada:</strong> 4+ &nbsp;·&nbsp; <strong>Duración:</strong> 15–20 min</p>
+      <p class="precio">$15.00</p>
+      <a href="Formulario.html" class="btn btn-primario">Consultar disponibilidad</a>
+    </div>
+  </div>
+</div>
+<div class="superposicion" id="modal-damas">
+  <div class="modal">
+    <button class="modal-cerrar" aria-label="Cerrar">✕</button>
+    <div class="modal-media"><img src="IMG/productos/damas.jpg" alt="Damas"></div>
+    <div class="modal-cuerpo">
+      <span class="chip">Estrategia</span>
+      <h2>Damas</h2>
+      <p>Sobre el mismo tablero de 64 casillas, cada jugador mueve sus fichas en diagonal buscando capturar las del rival y coronar reinas. Reglas simples, profundidad táctica y partidas cortas ideales para cualquier edad.</p>
+      <p><strong>Jugadores:</strong> 2 jugadores &nbsp;·&nbsp; <strong>Edad recomendada:</strong> 6+ &nbsp;·&nbsp; <strong>Duración:</strong> 20–30 min</p>
+      <p class="precio">$18.00</p>
+      <a href="Formulario.html" class="btn btn-primario">Consultar disponibilidad</a>
+    </div>
+  </div>
+</div>
+<div class="superposicion" id="modal-shogi">
+  <div class="modal">
+    <button class="modal-cerrar" aria-label="Cerrar">✕</button>
+    <div class="modal-media"><img src="IMG/productos/shogi.jpg" alt="Shogi"></div>
+    <div class="modal-cuerpo">
+      <span class="chip">Estrategia</span>
+      <h2>Shogi</h2>
+      <p>El ajedrez japonés: un duelo de estrategia donde las piezas capturadas cambian de bando y vuelven al tablero en tus propias filas. Más dinámico que el ajedrez clásico y con una curva de aprendizaje propia.</p>
+      <p><strong>Jugadores:</strong> 2 jugadores &nbsp;·&nbsp; <strong>Edad recomendada:</strong> 10+ &nbsp;·&nbsp; <strong>Duración:</strong> 45–60 min</p>
+      <p class="precio">$28.00</p>
+      <a href="Formulario.html" class="btn btn-primario">Consultar disponibilidad</a>
+    </div>
+  </div>
+</div>
+<div class="superposicion" id="modal-mancala">
+  <div class="modal">
+    <button class="modal-cerrar" aria-label="Cerrar">✕</button>
+    <div class="modal-media"><img src="IMG/productos/mancala.jpg" alt="Mancala"></div>
+    <div class="modal-cuerpo">
+      <span class="chip">Familiar</span>
+      <h2>Mancala</h2>
+      <p>Uno de los juegos de mesa más antiguos que se conocen: vas distribuyendo semillas por los pozos del tablero para acumular la mayor cantidad en tu granero. Reglas cortas, estrategia sorprendente.</p>
+      <p><strong>Jugadores:</strong> 2 jugadores &nbsp;·&nbsp; <strong>Edad recomendada:</strong> 6+ &nbsp;·&nbsp; <strong>Duración:</strong> 15–20 min</p>
+      <p class="precio">$20.00</p>
+      <a href="Formulario.html" class="btn btn-primario">Consultar disponibilidad</a>
+    </div>
+  </div>
+</div>
+<div class="superposicion" id="modal-cartas-de-poker">
+  <div class="modal">
+    <button class="modal-cerrar" aria-label="Cerrar">✕</button>
+    <div class="modal-media"><img src="IMG/productos/cartas-de-poker.jpg" alt="Cartas de Póker"></div>
+    <div class="modal-cuerpo">
+      <span class="chip">Cartas</span>
+      <h2>Cartas de Póker</h2>
+      <p>Un mazo de 52 cartas de calidad profesional, con acabado plastificado para que dure partida tras partida. Base de innumerables juegos: póker, truco, escoba, solitario y todos los clásicos de cartas.</p>
+      <p><strong>Jugadores:</strong> 2–8 jugadores &nbsp;·&nbsp; <strong>Edad recomendada:</strong> 10+ &nbsp;·&nbsp; <strong>Duración:</strong> variable</p>
+      <p class="precio">$10.00</p>
+      <a href="Formulario.html" class="btn btn-primario">Consultar disponibilidad</a>
+    </div>
+  </div>
+</div>
+<div class="superposicion" id="modal-parchis">
+  <div class="modal">
+    <button class="modal-cerrar" aria-label="Cerrar">✕</button>
+    <div class="modal-media"><img src="IMG/productos/parchis.jpg" alt="Parchís"></div>
+    <div class="modal-cuerpo">
+      <span class="chip">Familiar</span>
+      <h2>Parchís</h2>
+      <p>Cuatro jugadores compiten por sacar sus cuatro fichas de la casa y recorrer todo el tablero antes que el resto, comiendo fichas rivales por el camino. El clásico infaltable de las tardes de tablero en familia.</p>
+      <p><strong>Jugadores:</strong> 2–4 jugadores &nbsp;·&nbsp; <strong>Edad recomendada:</strong> 6+ &nbsp;·&nbsp; <strong>Duración:</strong> 30–45 min</p>
+      <p class="precio">$22.00</p>
+      <a href="Formulario.html" class="btn btn-primario">Consultar disponibilidad</a>
+    </div>
+  </div>
+</div>
+<div class="superposicion" id="modal-mahjong">
+  <div class="modal">
+    <button class="modal-cerrar" aria-label="Cerrar">✕</button>
+    <div class="modal-media"><img src="IMG/productos/mahjong.jpg" alt="Mahjong"></div>
+    <div class="modal-cuerpo">
+      <span class="chip">Estrategia</span>
+      <h2>Mahjong</h2>
+      <p>Con 144 fichas ilustradas con caracteres, bambúes y círculos, armá combinaciones y sé el primero en completar tu mano. Un clásico chino de estrategia y memoria, con piezas de calidad que se sienten increíbles en la mano.</p>
+      <p><strong>Jugadores:</strong> 4 jugadores &nbsp;·&nbsp; <strong>Edad recomendada:</strong> 10+ &nbsp;·&nbsp; <strong>Duración:</strong> 60–90 min</p>
+      <p class="precio">$55.00</p>
+      <a href="Formulario.html" class="btn btn-primario">Consultar disponibilidad</a>
+    </div>
+  </div>
+</div>
+<div class="superposicion" id="modal-go">
+  <div class="modal">
+    <button class="modal-cerrar" aria-label="Cerrar">✕</button>
+    <div class="modal-media"><img src="IMG/productos/go.jpg" alt="Go"></div>
+    <div class="modal-cuerpo">
+      <span class="chip">Estrategia</span>
+      <h2>Go</h2>
+      <p>Sobre un tablero cuadriculado de 9x9 o 19x19, colocá piedras para rodear el mayor territorio posible y capturar las piedras del rival. Reglas mínimas, profundidad estratégica casi infinita: uno de los juegos más antiguos y respetados del mundo.</p>
+      <p><strong>Jugadores:</strong> 2 jugadores &nbsp;·&nbsp; <strong>Edad recomendada:</strong> 8+ &nbsp;·&nbsp; <strong>Duración:</strong> 30–60 min</p>
+      <p class="precio">$40.00</p>
+      <a href="Formulario.html" class="btn btn-primario">Consultar disponibilidad</a>
+    </div>
+  </div>
+</div>
+<div class="superposicion" id="modal-backgammon">
+  <div class="modal">
+    <button class="modal-cerrar" aria-label="Cerrar">✕</button>
+    <div class="modal-media"><img src="IMG/productos/backgammon.jpg" alt="Backgammon"></div>
+    <div class="modal-cuerpo">
+      <span class="chip">Estrategia</span>
+      <h2>Backgammon</h2>
+      <p>Combiná suerte y táctica moviendo tus fichas por los triángulos del tablero según lo que marquen los dados, buscando sacarlas todas antes que tu rival. Uno de los juegos de mesa más antiguos que sigue vigente en todo el mundo.</p>
+      <p><strong>Jugadores:</strong> 2 jugadores &nbsp;·&nbsp; <strong>Edad recomendada:</strong> 8+ &nbsp;·&nbsp; <strong>Duración:</strong> 20–40 min</p>
+      <p class="precio">$45.00</p>
+      <a href="Formulario.html" class="btn btn-primario">Consultar disponibilidad</a>
+    </div>
+  </div>
+</div>
+<div class="superposicion" id="modal-domino">
+  <div class="modal">
+    <button class="modal-cerrar" aria-label="Cerrar">✕</button>
+    <div class="modal-media"><img src="IMG/productos/domino.jpg" alt="Dominó"></div>
+    <div class="modal-cuerpo">
+      <span class="chip">Familiar</span>
+      <h2>Dominó</h2>
+      <p>Fichas de doble seis para encadenar números iguales, bloquear al rival y quedarte con la menor cantidad de puntos posible en la mano. Simple de aprender, imposible de aburrirse con las partidas rápidas.</p>
+      <p><strong>Jugadores:</strong> 2–4 jugadores &nbsp;·&nbsp; <strong>Edad recomendada:</strong> 6+ &nbsp;·&nbsp; <strong>Duración:</strong> 15–30 min</p>
+      <p class="precio">$16.00</p>
+      <a href="Formulario.html" class="btn btn-primario">Consultar disponibilidad</a>
+    </div>
+  </div>
+</div>
+<div class="superposicion" id="modal-baraja-espanola">
+  <div class="modal">
+    <button class="modal-cerrar" aria-label="Cerrar">✕</button>
+    <div class="modal-media"><img src="IMG/productos/baraja-espanola.jpg" alt="Baraja Española"></div>
+    <div class="modal-cuerpo">
+      <span class="chip">Cartas</span>
+      <h2>Baraja Española</h2>
+      <p>El mazo de 40 o 48 cartas con los cuatro palos tradicionales: oros, copas, espadas y bastos. Imprescindible para el truco, la escoba de quince, el chinchón y todos los juegos de cartas de siempre.</p>
+      <p><strong>Jugadores:</strong> 2–6 jugadores &nbsp;·&nbsp; <strong>Edad recomendada:</strong> 8+ &nbsp;·&nbsp; <strong>Duración:</strong> variable</p>
+      <p class="precio">$9.00</p>
+      <a href="Formulario.html" class="btn btn-primario">Consultar disponibilidad</a>
+    </div>
+  </div>
+</div>
+
+<footer class="pie">
+  <div class="contenedor">
+    <div>
+      <div class="pie-marca"><img src="IMG/logoMeeple-blanco.png" alt="Meeple Corner"></div>
+      <p>Tienda de juegos clásicos: estrategia, familia y cartas para todas las edades.</p>
+      <div class="redes">
+        <a href="https://www.instagram.com/meeplecorner" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+        <a href="https://x.com/meeplecorner" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a>
+        <a href="https://www.facebook.com/meeplecorner" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h4>Ayuda</h4>
+      <ul>
+        <li><a href="noticias.html">Noticias</a></li>
+        <li><a href="pregunta.html">Preguntas frecuentes</a></li>
+        <li><a href="Formulario.html">Contacto</a></li>
+        <li><a href="desarrolladores.html">Desarrolladores</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contacto</h4>
+      <ul>
+        <li>Av. Costanera esq. Mcal. Estigarribia, Encarnación</li>
+        <li>+595 987 654 321</li>
+        <li>hola@meeplecorner.com.py</li>
+        <li>Lun a Sáb 9:00–20:00</li>
+      </ul>
+    </div>
+  </div>
+  <div class="pie-inferior">
+    <span>© <span id="anio-actual"></span> Meeple Corner. Todos los derechos reservados.</span>
+    <a href="privacidad.html">Política de privacidad</a>
+  </div>
+</footer>
+
+<button class="volver-arriba" aria-label="Volver arriba">↑</button>
+<script src="JS/main.js"></script>
+</body>
+</html>
